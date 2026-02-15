@@ -47,6 +47,11 @@
             <!-- //this is for oauth security, yeh apn aap se ek mini frontend types bna dega -->
         </dependency>
 
+        <dependency>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-data-mongodb</artifactId>
+</dependency>
+
  <dependency>
     <groupId>io.jsonwebtoken</groupId>
     <artifactId>jjwt-api</artifactId>
